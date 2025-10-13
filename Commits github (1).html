@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Checklist Commits Github</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f7f9fa;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 500px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      padding: 32px 24px 24px 24px;
+    }
+    h2 {
+      text-align: center;
+      color: #007bff;
+      margin-bottom: 12px;
+    }
+    .subtitle {
+      text-align: center;
+      color: #444;
+      font-size: 1.1em;
+      margin-bottom: 24px;
+    }
+    .checklist-item {
+      background: #f0f4ff;
+      border-radius: 8px;
+      margin-bottom: 14px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      transition: background 0.2s;
+    }
+    .checklist-item:hover {
+      background: #e0eaff;
+    }
+    label {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1em;
+      color: #222;
+    }
+    input[type="checkbox"] {
+      accent-color: #007bff;
+      width: 20px;
+      height: 20px;
+      margin-right: 8px;
+    }
+    a {
+      color: #007bff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    a:hover {
+      color: #0056b3;
+      text-decoration: underline;
+    }
+    .help-btn {
+      margin-left: 8px;
+      cursor: pointer;
+      background: #007bff;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      padding: 2px 8px;
+      font-size: 1em;
+      transition: background 0.2s;
+    }
+    .help-btn:hover {
+      background: #0056b3;
+    }
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background: rgba(0,0,0,0.4);
+    }
+    .modal-content {
+      background: #fff;
+      margin: 10% auto;
+      padding: 20px;
+      border-radius: 8px;
+      width: 300px;
+      position: relative;
+    }
+    .close {
+      color: #aaa;
+      position: absolute;
+      right: 12px;
+      top: 8px;
+      font-size: 24px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .congrats {
+      display: none;
+      text-align: center;
+      background: #d4edda;
+      color: #155724;
+      border-radius: 8px;
+      padding: 16px;
+      margin-top: 24px;
+      font-size: 1.15em;
+      font-weight: 500;
+      animation: fadeIn 1s;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Checklist Commits Github</h2>
+    <div class="subtitle">Complete cada etapa e domine os comandos do Git!</div>
+    <form id="checklist-form">
+      <h3>Demais acessos</h3>
+      <div class="checklist-item">
+        <label for="item7">
+          <input type="checkbox" id="item7">
+          Criar nova branch no repositório
+        </label>
+        <button type="button" class="help-btn" onclick="showModal('modal7')">?</button>
+      </div>
+      <div class="checklist-item">
+        <label for="item8">
+          <input type="checkbox" id="item8">
+          Mudar para a branch main
+        </label>
+        <button type="button" class="help-btn" onclick="showModal('modal8')">?</button>
+      </div>
+      <div class="checklist-item">
+        <label for="item8b">
+          <input type="checkbox" id="item8b">
+          Fazer pull da branch anterior
+        </label>
+        <button type="button" class="help-btn" onclick="showModal('modal8b')">?</button>
+      </div>
+      <div class="checklist-item">
+        <label for="item9">
+          <input type="checkbox" id="item9">
+          Adicionar alterações no staging
+        </label>
+        <button type="button" class="help-btn" onclick="showModal('modal9')">?</button>
+      </div>
+      <div class="checklist-item">
+        <label for="item10">
+          <input type="checkbox" id="item10">
+          Fazer commit das alterações
+        </label>
+        <button type="button" class="help-btn" onclick="showModal('modal10')">?</button>
+      </div>
+      <div class="checklist-item">
+        <label for="item11">
+          <input type="checkbox" id="item11">
+          Fazer push das alterações no github
+        </label>
+        <button type="button" class="help-btn" onclick="showModal('modal11')">?</button>
+      </div>
+      <div class="checklist-item">
+        <label for="item12">
+          <input type="checkbox" id="item12">
+          Fazer PR para a branch main
+        </label>
+        <button type="button" class="help-btn" onclick="showModal('modal12')">?</button>
+      </div>
+      <div class="congrats" id="congrats-msg">
+        Parabéns! Você concluiu todos os passos dos commits no GitHub! 🎉
+      </div>
+    </form>
+  </div>
+
+  <!-- Modais -->
+  <div id="modal7" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('modal7')">&times;</span><b>Comando:</b><br>git checkout -b nome-da-branch</div></div>
+  <div id="modal8" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('modal8')">&times;</span><b>Comando:</b><br>git checkout main</div></div>
+  <div id="modal8b" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('modal8b')">&times;</span><b>Comando:</b><br>git pull origin nome-da-branch-anterior</div></div>
+  <div id="modal9" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('modal9')">&times;</span><b>Comando:</b><br>git add .</div></div>
+  <div id="modal10" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('modal10')">&times;</span><b>Comando:</b><br>git commit -m "mensagem do commit"</div></div>
+  <div id="modal11" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('modal11')">&times;</span><b>Comando:</b><br>git push origin nome-da-branch</div></div>
+  <div id="modal12" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('modal12')">&times;</span><b>Comando:</b><br>Realizar Pull Request (PR) pelo site do Github</div></div>
+
+  <script>
+    function showModal(id) {
+      document.getElementById(id).style.display = 'block';
+    }
+    function closeModal(id) {
+      document.getElementById(id).style.display = 'none';
+    }
+    window.onclick = function(event) {
+      for (let i = 7; i <= 12; i++) {
+        let modal = document.getElementById('modal'+i);
+        if (modal && event.target == modal) {
+          modal.style.display = "none";
+        }
+      }
+    }
+    // Mensagem de parabéns ao completar tudo
+    const form = document.getElementById('checklist-form');
+    const congrats = document.getElementById('congrats-msg');
+    form.addEventListener('change', function() {
+      const checkboxes = form.querySelectorAll('input[type="checkbox"]');
+      const allChecked = Array.from(checkboxes).every(cb => cb.checked);
+      congrats.style.display = allChecked ? 'block' : 'none';
+    });
+  </script>
+</body>
+</html>

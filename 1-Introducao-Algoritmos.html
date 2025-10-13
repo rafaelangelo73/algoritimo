@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Checklist Curso de Algoritmo</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f7f9fa;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 500px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      padding: 32px 24px 24px 24px;
+    }
+    h2 {
+      text-align: center;
+      color: #007bff;
+      margin-bottom: 12px;
+    }
+    .subtitle {
+      text-align: center;
+      color: #444;
+      font-size: 1.1em;
+      margin-bottom: 24px;
+    }
+    .ld-table-list-item {
+      background: #f0f4ff;
+      border-radius: 8px;
+      margin-bottom: 14px;
+      padding: 10px 14px;
+      display: block;
+      align-items: center;
+      transition: background 0.2s;
+    }
+    .ld-table-list-item:hover {
+      background: #e0eaff;
+    }
+    label {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1em;
+      color: #222;
+    }
+    input[type="checkbox"] {
+      accent-color: #007bff;
+      width: 20px;
+      height: 20px;
+      margin-right: 8px;
+    }
+    a {
+      color: #007bff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    a:hover {
+      color: #0056b3;
+      text-decoration: underline;
+    }
+    .congrats {
+      display: none;
+      text-align: center;
+      background: #d4edda;
+      color: #155724;
+      border-radius: 8px;
+      padding: 16px;
+      margin-top: 24px;
+      font-size: 1.15em;
+      font-weight: 500;
+      animation: fadeIn 1s;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    /* Adiciona estilos para blocos de exercícios e PR */
+    .exercicios-bloco, .ld-table-list-item[class*="ex"] {
+      background: #fffbe6;
+      border-left: 6px solid #ffd700;
+      border-radius: 8px;
+      margin: 18px 0 18px 0;
+      padding: 16px 18px 10px 18px;
+    }
+    .exercicios-bloco h4 {
+      margin-top: 0;
+      color: #b8860b;
+      font-size: 1.08em;
+      font-weight: 600;
+    }
+    .pr-bloco {
+      background: #e6f7ff;
+      border-left: 6px solid #0056b3;
+      border-radius: 8px;
+      margin: 18px 0 18px 0;
+      padding: 16px 18px 10px 18px;
+      display: flex;
+      align-items: center;
+    }
+    .pr-bloco label {
+      color: #0056b3;
+      font-weight: 500;
+    }
+    /* Adiciona cor especial para a div Criar repositório no Github */
+    .ld-table-list-item-git-init {
+      background: #ffe4b5;
+      border-radius: 8px;
+      margin-bottom: 14px;
+      padding: 10px 14px;
+      display: block;
+      align-items: center;
+      transition: background 0.2s;
+    }
+    .ld-table-list-item-git-init:hover {
+      background: #ffd699;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Checklist Curso de Algoritmo</h2>
+    <div class="subtitle">Acompanhe seu progresso e celebre cada conquista!</div>
+    <form id="checklist-form">
+      <!-- Criar conta no curso em vídeo -->
+      <div class="ld-table-list-item ld-topic-list-26279" id="ld-topic-list-26279" data-ld-expand-list="">
+        <div class="ld-table-list-item ld-table-list-item-26230" id="ld-table-list-item-26230">
+          <label>
+            <input type="checkbox" name="aula1">
+            <a href="https://www.cursoemvideo.com/curso/curso-de-algoritmo/" target="_blank">
+              Criar conta no Curso em Vídeo
+            </a>
+          </label>
+        </div>
+        <!-- Criar repositório no Github -->
+        <div class="ld-table-list-item ld-table-list-item-git-init" id="ld-table-list-item-git-init">
+          <label>
+            <input type="checkbox" name="gitinit">
+            <a href="Tutorial Github.html" target="_blank">
+              Criar repositório no Github
+            </a>
+          </label>
+        </div>
+        <!-- Aula 1 -->
+        <div class="ld-table-list-item ld-table-list-item-26230" id="ld-table-list-item-26230">
+          <label>
+            <input type="checkbox" name="aula1">
+            <a href="https://www.cursoemvideo.com/curso/curso-de-algoritmo/aulas/algoritmo/modulos/introducao-a-algoritmos/" target="_blank">
+              Aula 1 – Introdução a Algoritmos
+            </a>
+          </label>
+        </div>
+        <!-- Exercício 1: Olá, Mundo! -->
+        <div class="ld-table-list-item ld-table-list-item-ex1" id="ld-table-list-item-ex1">
+          <label>
+            <input type="checkbox" name="exercicio1">
+            <a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=2" target="_blank">
+              Realizar Exercício 1: Olá, Mundo!
+            </a>
+          </label>
+        </div>
+        <!-- Fazer novo PR (Pull Request) -->
+        <div class="pr-bloco">
+          <label>
+            <input type="checkbox" name="pr1">
+            <a href="Commits github.html" target="_blank">
+              Fazer novo PR (Pull Request)
+            </a>
+          </label>
+        </div>
+        <!-- Aula 2 -->
+        <div class="ld-table-list-item ld-table-list-item-26233" id="ld-table-list-item-26233">
+          <label>
+            <input type="checkbox" name="aula2">
+            <a href="https://www.cursoemvideo.com/curso/curso-de-algoritmo/aulas/algoritmo/modulos/conteudo-para-o-curso-de-algoritmo/" target="_blank">
+              Aula 2 – Primeiro Algoritmo
+            </a>
+          </label>
+        </div>
+        <!-- Exercício 2: Boas-vindas -->
+        <div class="ld-table-list-item ld-table-list-item-ex2" id="ld-table-list-item-ex2">
+          <label>
+            <input type="checkbox" name="exercicio2">
+            <a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=2" target="_blank">
+              Realizar Exercício 2: Mensagem de Boas-vindas
+            </a>
+          </label>
+        </div>
+        <!-- Fazer novo PR (Pull Request) -->
+        <div class="pr-bloco">
+            <label>
+                <input type="checkbox" name="pr2">
+                <a href="Commits github.html" target="_blank">
+                    Fazer novo PR (Pull Request)
+                </a>
+            </label>
+        </div>
+        <!-- Aula 3 -->
+        <div class="ld-table-list-item ld-table-list-item-26235" id="ld-table-list-item-26235">
+            <label>
+                <input type="checkbox" name="aula3">
+                <a href="https://www.cursoemvideo.com/curso/curso-de-algoritmo/aulas/algoritmo/modulos/primeiro-algoritmo/" target="_blank">
+                    Aula 3 – Comando de Entrada e Operadores
+                </a>
+            </label>
+        </div>
+        <!-- Exercício 3: Nome e salário -->
+        <div class="ld-table-list-item ld-table-list-item-ex3" id="ld-table-list-item-ex3">
+          <label>
+            <input type="checkbox" name="exercicio3">
+            <a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=2" target="_blank">
+              Realizar Exercício 3: Nome e Salário
+            </a>
+          </label>
+        </div>
+        <!-- Fazer novo PR (Pull Request) -->
+        <div class="pr-bloco">
+            <label>
+                <input type="checkbox" name="pr3">
+                <a href="Commits github.html" target="_blank">
+                    Fazer novo PR (Pull Request)
+                </a>
+            </label>
+        </div>
+        <!-- Aula 4 -->
+        <div class="ld-table-list-item ld-table-list-item-26244" id="ld-table-list-item-26244">
+          <label>
+            <input type="checkbox" name="aula4">
+            <a href="https://www.cursoemvideo.com/curso/curso-de-algoritmo/aulas/algoritmo/modulos/operadores-logicos-e-relacionais/" target="_blank">
+              Aula 4 – Operadores Lógicos e Relacionais
+            </a>
+          </label>
+        </div>
+        <!-- Exercícios 4 a 6 -->
+        <div class="exercicios-bloco">
+          <h4>Exercícios 4 a 16</h4>
+          <div class="ld-table-list-item ld-table-list-item-ex4"><label><input type="checkbox" name="exercicio4"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=2" target="_blank">Exercício 4: Somatório de dois números</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex5"><label><input type="checkbox" name="exercicio5"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=2" target="_blank">Exercício 5: Média de notas</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex6"><label><input type="checkbox" name="exercicio6"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=2" target="_blank">Exercício 6: Antecessor e Sucessor</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex7"><label><input type="checkbox" name="exercicio7"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=2" target="_blank">Exercício 7: Dobro e terça parte</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex8"><label><input type="checkbox" name="exercicio8"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=2" target="_blank">Exercício 8: Distância em metros</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex9"><label><input type="checkbox" name="exercicio9"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=2" target="_blank">Exercício 9: Conversão de dinheiro</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex10"><label><input type="checkbox" name="exercicio10"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=2" target="_blank">Exercício 10: Área e tinta</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex11"><label><input type="checkbox" name="exercicio11"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=2" target="_blank">Exercício 11: Delta da equação</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex12"><label><input type="checkbox" name="exercicio12"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=2" target="_blank">Exercício 12: Preço promocional</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex13"><label><input type="checkbox" name="exercicio13"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=2" target="_blank">Exercício 13: Novo salário</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex14"><label><input type="checkbox" name="exercicio14"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=2" target="_blank">Exercício 14: Locadora de carros</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex15"><label><input type="checkbox" name="exercicio15"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=2" target="_blank">Exercício 15: Salário por dias trabalhados</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex16"><label><input type="checkbox" name="exercicio16"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=2" target="_blank">Exercício 16: Redução do tempo de vida do fumante</a></label></div>
+        </div>
+        <div class="pr-bloco">
+          <label><input type="checkbox" name="pr7_16"><a href="Commits github.html" target="_blank">Fazer novo PR (Pull Request)</a></label>
+        </div>
+        <!-- Aula 5 -->
+        <div class="ld-table-list-item ld-table-list-item-26247" id="ld-table-list-item-26247">
+          <label>
+            <input type="checkbox" name="aula5">
+            <a href="https://www.cursoemvideo.com/curso/curso-de-algoritmo/aulas/algoritmo/modulos/introducao-ao-scratch/" target="_blank">
+              Aula 5 – Introdução ao Scratch
+            </a>
+          </label>
+        </div>
+        <!-- Aula 6 -->
+        <div class="ld-table-list-item ld-table-list-item-26250" id="ld-table-list-item-26250">
+          <label>
+            <input type="checkbox" name="aula6">
+            <a href="https://www.cursoemvideo.com/curso/curso-de-algoritmo/aulas/algoritmo/modulos/exercicios-de-algoritmo-resolvidos/" target="_blank">
+              Aula 6 – Exercícios de Algoritmo Resolvidos
+            </a>
+          </label>
+        </div>
+        <!-- Aula 7 -->
+        <div class="ld-table-list-item ld-table-list-item-26253" id="ld-table-list-item-26253">
+          <label>
+            <input type="checkbox" name="aula7">
+            <a href="https://www.cursoemvideo.com/curso/curso-de-algoritmo/aulas/algoritmo/modulos/estruturas-condicionais-1/" target="_blank">
+              Aula 7 – Estruturas Condicionais 1 - Condições Básicas
+            </a>
+          </label>
+        </div>
+        <!-- Exercícios 17 a 25 -->
+        <div class="exercicios-bloco">
+          <h4>Exercícios 17 a 25</h4>
+          <div class="ld-table-list-item ld-table-list-item-ex17"><label><input type="checkbox" name="exercicio17"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=3" target="_blank">Exercício 17: Velocidade e multa</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex18"><label><input type="checkbox" name="exercicio18"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=3" target="_blank">Exercício 18: Ano de nascimento e voto</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex19"><label><input type="checkbox" name="exercicio19"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=3" target="_blank">Exercício 19: Média e aproveitamento</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex20"><label><input type="checkbox" name="exercicio20"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=3" target="_blank">Exercício 20: Par ou ímpar</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex21"><label><input type="checkbox" name="exercicio21"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=3" target="_blank">Exercício 21: Ano bissexto</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex22"><label><input type="checkbox" name="exercicio22"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=3" target="_blank">Exercício 22: Alistamento militar</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex23"><label><input type="checkbox" name="exercicio23"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=3" target="_blank">Exercício 23: Promoção Dia da Mulher</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex24"><label><input type="checkbox" name="exercicio24"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=3" target="_blank">Exercício 24: Preço da passagem</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex25"><label><input type="checkbox" name="exercicio25"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=3" target="_blank">Exercício 25: Triângulo</a></label></div>
+        </div>
+        <div class="pr-bloco">
+          <label><input type="checkbox" name="pr17_25"><a href="Commits github.html" target="_blank">Fazer novo PR (Pull Request)</a></label>
+        </div>
+        <!-- Aula 8 -->
+        <div class="ld-table-list-item ld-table-list-item-26256" id="ld-table-list-item-26256">
+          <label>
+            <input type="checkbox" name="aula8">
+            <a href="https://www.cursoemvideo.com/curso/curso-de-algoritmo/aulas/algoritmo/modulos/estruturas-condicionais-2/" target="_blank">
+              Aula 8 – Estruturas Condicionais 2 - Condições Compostas
+            </a>
+          </label>
+        </div>
+        <!-- Exercícios 26 a 37 -->
+        <div class="exercicios-bloco">
+          <h4>Exercícios 26 a 37</h4>
+          <div class="ld-table-list-item ld-table-list-item-ex26"><label><input type="checkbox" name="exercicio26"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=4" target="_blank">Exercício 26: Comparação de dois números</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex27"><label><input type="checkbox" name="exercicio27"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=4" target="_blank">Exercício 27: Média e situação do aluno</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex28"><label><input type="checkbox" name="exercicio28"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=4" target="_blank">Exercício 28: Área e classificação de terreno</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex29"><label><input type="checkbox" name="exercicio29"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=4" target="_blank">Exercício 29: Novo salário por tempo de empresa</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex30"><label><input type="checkbox" name="exercicio30"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=4" target="_blank">Exercício 30: Tipo de triângulo</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex31"><label><input type="checkbox" name="exercicio31"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=4" target="_blank">Exercício 31: Jogo JoKenPo</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex32"><label><input type="checkbox" name="exercicio32"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=4" target="_blank">Exercício 32: Jogo de sorteio</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex33"><label><input type="checkbox" name="exercicio33"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=4" target="_blank">Exercício 33: Empréstimo bancário</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex34"><label><input type="checkbox" name="exercicio34"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=4" target="_blank">Exercício 34: IMC</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex35"><label><input type="checkbox" name="exercicio35"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=4" target="_blank">Exercício 35: Aluguel de carros</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex36"><label><input type="checkbox" name="exercicio36"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=4" target="_blank">Exercício 36: Pontos por atividade física</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex37"><label><input type="checkbox" name="exercicio37"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=4" target="_blank">Exercício 37: Reajuste salarial por gênero e tempo</a></label></div>
+        </div>
+        <div class="pr-bloco">
+          <label><input type="checkbox" name="pr26_37"><a href="Commits github.html" target="_blank">Fazer novo PR (Pull Request)</a></label>
+        </div>
+        <!-- Aula 9 -->
+        <div class="ld-table-list-item ld-table-list-item-26259" id="ld-table-list-item-26259">
+          <label>
+            <input type="checkbox" name="aula9">
+            <a href="https://www.cursoemvideo.com/curso/curso-de-algoritmo/aulas/algoritmo/modulos/estruturas-de-repeticao-1/" target="_blank">
+              Aula 9 – Estruturas de Repetição 1 - Enquanto
+            </a>
+          </label>
+        </div>
+        <!-- Exercícios 38 a 55 -->
+        <div class="exercicios-bloco">
+          <h4>Exercícios 38 a 55</h4>
+          <div class="ld-table-list-item ld-table-list-item-ex38"><label><input type="checkbox" name="exercicio38"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=5" target="_blank">Exercício 38: Contagem 6 a 11</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex39"><label><input type="checkbox" name="exercicio39"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=5" target="_blank">Exercício 39: Contagem regressiva 10 a 3</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex40"><label><input type="checkbox" name="exercicio40"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=5" target="_blank">Exercício 40: Contagem de 0 a 18 de 3 em 3</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex41"><label><input type="checkbox" name="exercicio41"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=5" target="_blank">Exercício 41: Contagem 100 a 0 de 5 em 5</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex42"><label><input type="checkbox" name="exercicio42"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=5" target="_blank">Exercício 42: Contagem até valor digitado</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex43"><label><input type="checkbox" name="exercicio43"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=5" target="_blank">Exercício 43: Contagem regressiva marcando divisíveis por 4</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex44"><label><input type="checkbox" name="exercicio44"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=5" target="_blank">Exercício 44: Contagem com incremento</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex45"><label><input type="checkbox" name="exercicio45"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=5" target="_blank">Exercício 45: Contagem flexível</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex46"><label><input type="checkbox" name="exercicio46"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=5" target="_blank">Exercício 46: Soma de 6 a 100</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex47"><label><input type="checkbox" name="exercicio47"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=5" target="_blank">Exercício 47: Soma de 500 a 0</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex48"><label><input type="checkbox" name="exercicio48"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=5" target="_blank">Exercício 48: Somatório de 7 números</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex49"><label><input type="checkbox" name="exercicio49"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=5" target="_blank">Exercício 49: Pares e ímpares</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex50"><label><input type="checkbox" name="exercicio50"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=5" target="_blank">Exercício 50: Sorteio de 20 números</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex51"><label><input type="checkbox" name="exercicio51"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=5" target="_blank">Exercício 51: Maior e menor preço</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex52"><label><input type="checkbox" name="exercicio52"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=5" target="_blank">Exercício 52: Média de idade</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex53"><label><input type="checkbox" name="exercicio53"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=5" target="_blank">Exercício 53: Idade e sexo de 5 pessoas</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex54"><label><input type="checkbox" name="exercicio54"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=5" target="_blank">Exercício 54: Peso e altura de 7 pessoas</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex55"><label><input type="checkbox" name="exercicio55"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=5" target="_blank">Exercício 55: Jogo de sorteio com tentativas</a></label></div>
+        </div>
+        <div class="pr-bloco">
+          <label><input type="checkbox" name="pr38_55"><a href="Commits github.html" target="_blank">Fazer novo PR (Pull Request)</a></label>
+        </div>
+        <!-- Aula 10 -->
+        <div class="ld-table-list-item ld-table-list-item-26261" id="ld-table-list-item-26261">
+          <label>
+            <input type="checkbox" name="aula10">
+            <a href="https://www.cursoemvideo.com/curso/curso-de-algoritmo/aulas/algoritmo/modulos/estruturas-de-repeticao-2/" target="_blank">
+              Aula 10 – Estruturas de Repetição 2 - Enquanto com Flag + Faça enquanto
+            </a>
+          </label>
+        </div>
+        <!-- Exercícios 56 a 63 -->
+        <div class="exercicios-bloco">
+          <h4>Exercícios 56 a 63</h4>
+          <div class="ld-table-list-item ld-table-list-item-ex56"><label><input type="checkbox" name="exercicio56"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=6" target="_blank">Exercício 56: Somatório até 1111</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex57"><label><input type="checkbox" name="exercicio57"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=6" target="_blank">Exercício 57: Salário e sexo de funcionários</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex58"><label><input type="checkbox" name="exercicio58"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=6" target="_blank">Exercício 58: Idade de alunos</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex59"><label><input type="checkbox" name="exercicio59"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=6" target="_blank">Exercício 59: Sexo e idade de pessoas</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex60"><label><input type="checkbox" name="exercicio60"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=6" target="_blank">Exercício 60: Nome, idade e sexo de pessoas</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex61"><label><input type="checkbox" name="exercicio61"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=6" target="_blank">Exercício 61: Contagem com faça enquanto</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex62"><label><input type="checkbox" name="exercicio62"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=6" target="_blank">Exercício 62: Idade com faça enquanto</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex63"><label><input type="checkbox" name="exercicio63"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=6" target="_blank">Exercício 63: Números com faça enquanto</a></label></div>
+        </div>
+        <div class="pr-bloco">
+          <label><input type="checkbox" name="pr56_63"><a href="Commits github.html" target="_blank">Fazer novo PR (Pull Request)</a></label>
+        </div>
+        <!-- Aula 11 -->
+        <div class="ld-table-list-item ld-table-list-item-26264" id="ld-table-list-item-26264">
+          <label>
+            <input type="checkbox" name="aula11">
+            <a href="https://www.cursoemvideo.com/curso/curso-de-algoritmo/aulas/algoritmo/modulos/estruturas-de-repeticao-3/" target="_blank">
+              Aula 11 – Estruturas de Repetição 3 - Repetição com Para
+            </a>
+          </label>
+        </div>
+        <!-- Exercícios 64 a 70 -->
+        <div class="exercicios-bloco">
+          <h4>Exercícios 64 a 70</h4>
+          <div class="ld-table-list-item ld-table-list-item-ex64"><label><input type="checkbox" name="exercicio64"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=7" target="_blank">Exercício 64: Contagem com para</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex65"><label><input type="checkbox" name="exercicio65"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=7" target="_blank">Exercício 65: Contagem regressiva com para</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex66"><label><input type="checkbox" name="exercicio66"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=7" target="_blank">Exercício 66: Tabuada</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex67"><label><input type="checkbox" name="exercicio67"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=7" target="_blank">Exercício 67: Contagem até valor digitado</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex68"><label><input type="checkbox" name="exercicio68"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=7" target="_blank">Exercício 68: Sexo e peso de 8 pessoas</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex69"><label><input type="checkbox" name="exercicio69"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=7" target="_blank">Exercício 69: PA</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex70"><label><input type="checkbox" name="exercicio70"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=7" target="_blank">Exercício 70: Sequência de Fibonacci</a></label></div>
+        </div>
+        <div class="pr-bloco">
+          <label><input type="checkbox" name="pr64_70"><a href="Commits github.html" target="_blank">Fazer novo PR (Pull Request)</a></label>
+        </div>
+        <!-- Aula 12 -->
+        <div class="ld-table-list-item ld-table-list-item-26267" id="ld-table-list-item-26267">
+          <label>
+            <input type="checkbox" name="aula12">
+            <a href="https://www.cursoemvideo.com/curso/curso-de-algoritmo/aulas/algoritmo/modulos/procedimentos/" target="_blank">
+              Aula 12 – Procedimentos
+            </a>
+          </label>
+        </div>
+        <!-- Exercícios Procedimentos 86 a 94 -->
+        <div class="exercicios-bloco">
+          <h4>Exercícios Procedimentos 86 a 94</h4>
+          <div class="ld-table-list-item ld-table-list-item-ex86"><label><input type="checkbox" name="exercicio86"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=9" target="_blank">Exercício 86: Gerador Olá Mundo</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex87"><label><input type="checkbox" name="exercicio87"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=9" target="_blank">Exercício 87: Gerador mensagem personalizada</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex88"><label><input type="checkbox" name="exercicio88"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=9" target="_blank">Exercício 88: Gerador mensagem repetida</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex89"><label><input type="checkbox" name="exercicio89"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=9" target="_blank">Exercício 89: Gerador borda personalizada</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex90"><label><input type="checkbox" name="exercicio90"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=9" target="_blank">Exercício 90: Somador procedimento</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex91"><label><input type="checkbox" name="exercicio91"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=9" target="_blank">Exercício 91: Maior procedimento</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex92"><label><input type="checkbox" name="exercicio92"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=9" target="_blank">Exercício 92: Par ou ímpar procedimento</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex93"><label><input type="checkbox" name="exercicio93"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=9" target="_blank">Exercício 93: Contador procedimento</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex94"><label><input type="checkbox" name="exercicio94"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=9" target="_blank">Exercício 94: Fibonacci procedimento</a></label></div>
+        </div>
+        <div class="pr-bloco">
+          <label><input type="checkbox" name="pr86_94"><a href="Commits github.html" target="_blank">Fazer novo PR (Pull Request)</a></label>
+        </div>
+        <!-- Aula 13 -->
+        <div class="ld-table-list-item ld-table-list-item-26270" id="ld-table-list-item-26270">
+          <label>
+            <input type="checkbox" name="aula13">
+            <a href="https://www.cursoemvideo.com/curso/curso-de-algoritmo/aulas/algoritmo/modulos/funcoes/" target="_blank">
+              Aula 13 – Funções
+            </a>
+          </label>
+        </div>
+        <!-- Exercícios Funções 95 a 100 -->
+        <div class="exercicios-bloco">
+          <h4>Exercícios Funções 95 a 100</h4>
+          <div class="ld-table-list-item ld-table-list-item-ex95"><label><input type="checkbox" name="exercicio95"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=10" target="_blank">Exercício 95: Somador função</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex96"><label><input type="checkbox" name="exercicio96"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=10" target="_blank">Exercício 96: Média função</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex97"><label><input type="checkbox" name="exercicio97"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=10" target="_blank">Exercício 97: Maior função</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex98"><label><input type="checkbox" name="exercicio98"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=10" target="_blank">Exercício 98: SuperSomador função</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex99"><label><input type="checkbox" name="exercicio99"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=10" target="_blank">Exercício 99: Potencia função</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex100"><label><input type="checkbox" name="exercicio100"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=10" target="_blank">Exercício 100: Situação função</a></label></div>
+        </div>
+        <div class="pr-bloco">
+          <label><input type="checkbox" name="pr95_100"><a href="Commits github.html" target="_blank">Fazer novo PR (Pull Request)</a></label>
+        </div>
+        <!-- Aula 14 -->
+        <div class="ld-table-list-item ld-table-list-item-26273" id="ld-table-list-item-26273">
+          <label>
+            <input type="checkbox" name="aula14">
+            <a href="https://www.cursoemvideo.com/curso/curso-de-algoritmo/aulas/algoritmo/modulos/vetores/" target="_blank">
+              Aula 14 – Vetores
+            </a>
+          </label>
+        </div>
+        <!-- Aula 15 -->
+        <div class="ld-table-list-item ld-table-list-item-26276" id="ld-table-list-item-26276">
+          <label>
+            <input type="checkbox" name="aula15">
+            <a href="https://www.cursoemvideo.com/curso/curso-de-algoritmo/aulas/algoritmo/modulos/matrizes/" target="_blank">
+              Aula 15 – Matrizes
+            </a>
+          </label>
+        </div>
+        <!-- Exercícios Vetores 71 a 85 -->
+        <div class="exercicios-bloco">
+          <h4>Exercícios Vetores 71 a 85</h4>
+          <div class="ld-table-list-item ld-table-list-item-ex71"><label><input type="checkbox" name="exercicio71"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=8" target="_blank">Exercício 71: Vetor 8 posições</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex72"><label><input type="checkbox" name="exercicio72"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=8" target="_blank">Exercício 72: Vetor 10 posições</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex73"><label><input type="checkbox" name="exercicio73"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=8" target="_blank">Exercício 73: Vetor decrescente</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex74"><label><input type="checkbox" name="exercicio74"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=8" target="_blank">Exercício 74: Vetor alternado</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex75"><label><input type="checkbox" name="exercicio75"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=8" target="_blank">Exercício 75: Vetor Fibonacci</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex76"><label><input type="checkbox" name="exercicio76"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=8" target="_blank">Exercício 76: Vetor aleatório</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex77"><label><input type="checkbox" name="exercicio77"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=8" target="_blank">Exercício 77: Vetor nomes</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex78"><label><input type="checkbox" name="exercicio78"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=8" target="_blank">Exercício 78: Vetor múltiplos de 10</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex79"><label><input type="checkbox" name="exercicio79"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=8" target="_blank">Exercício 79: Vetor pares</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex80"><label><input type="checkbox" name="exercicio80"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=8" target="_blank">Exercício 80: Vetor chave</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex81"><label><input type="checkbox" name="exercicio81"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=8" target="_blank">Exercício 81: Vetor idade</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex82"><label><input type="checkbox" name="exercicio82"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=8" target="_blank">Exercício 82: Vetor notas</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex83"><label><input type="checkbox" name="exercicio83"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=8" target="_blank">Exercício 83: Vetor ordenado</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex84"><label><input type="checkbox" name="exercicio84"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=8" target="_blank">Exercício 84: Vetor menores de idade</a></label></div>
+          <div class="ld-table-list-item ld-table-list-item-ex85"><label><input type="checkbox" name="exercicio85"><a href="https://www.cursoemvideo.com/wp-content/uploads/2019/08/exercicios-algoritmos.pdf#page=8" target="_blank">Exercício 85: Vetor funcionárias mulheres</a></label></div>
+        </div>
+        <div class="pr-bloco">
+          <label><input type="checkbox" name="pr71_85"><a href="Commits github.html" target="_blank">Fazer novo PR (Pull Request)</a></label>
+        </div>
+      </div>
+      <div class="congrats" id="congrats-msg">
+        Parabéns! Você concluiu todas as etapas do checklist! Continue aprendendo e evoluindo 🚀
+      </div>
+    </form>
+  </div>
+  <script>
+    // Exibe mensagem de parabéns ao completar tudo
+    const form = document.getElementById('checklist-form');
+    const congrats = document.getElementById('congrats-msg');
+    form.addEventListener('change', function() {
+      const checkboxes = form.querySelectorAll('input[type="checkbox"]');
+      const allChecked = Array.from(checkboxes).every(cb => cb.checked);
+      congrats.style.display = allChecked ? 'block' : 'none';
+    });
+  </script>
+</body>
+</html>
