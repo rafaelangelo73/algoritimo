@@ -9,7 +9,7 @@ Var
   nome:caracter
 Inicio
 // Seção de Comandos, procedimento, funções, operadores, etc... 
-  escreval("digite seu nome:")
+  escreva("digite seu nome:")
   leia(nome)
-  escreva("muito prazer ",nome)
+  escreva("olá " ,nome , " , é um prazer te conhecer!")
 Fimalgoritmo
