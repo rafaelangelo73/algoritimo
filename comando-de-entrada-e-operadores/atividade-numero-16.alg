@@ -2,7 +2,7 @@ Algoritmo "valores"
 
 Var
   N1 , N2: real
-  M : real
+  
 Inicio
   escreva("quantos cigarros voce fuma por dia ? " )
   leia(N1)
