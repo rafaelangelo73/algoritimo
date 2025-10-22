@@ -13,7 +13,7 @@ Inicio
   total_idade <- 0
   maior_idade <- 0
   homem30 <- 0
-  menor_idade_mulher <- 1000 // Inicializa com um valor alto
+  menor_idade_mulher <- 1000 
 
   repita
   escreval("Digite seu nome: ")
