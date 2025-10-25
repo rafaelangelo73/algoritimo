@@ -1,9 +1,9 @@
 algoritmo "funcao"
 
 var
-N1 , N2 , M : inteiro
+N1 , N2 , M : real
 
-funcao media(X , Y : inteiro) : inteiro
+funcao media(X , Y : real) : real
 inicio
   retorne   (X + Y)/2
   fimfuncao
